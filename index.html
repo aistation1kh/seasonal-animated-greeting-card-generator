@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fbf8f3">
+  <meta name="description" content="Make a little seasonal magic. Create and share your own animated greeting card.">
+  <title>Season’s Greetings — a little card maker</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="Little Seasons home"><span class="brand-mark" aria-hidden="true">✳</span> little seasons</a>
+    <span class="top-note">A tiny bit of joy, made by you</span>
+  </header>
+
+  <main class="workspace">
+    <section class="intro" aria-labelledby="page-title">
+      <p class="eyebrow"><span class="eyebrow-dot"></span> YOUR VERY OWN GREETING CARD STUDIO</p>
+      <h1 id="page-title">Make a little<br><em>seasonal magic.</em></h1>
+      <p class="intro-copy">Pick a season, add a note, and send a small moment of happy to someone you love.</p>
+
+      <div class="editor">
+        <fieldset class="season-picker">
+          <legend>Choose your season</legend>
+          <div class="season-options" role="group" aria-label="Card season">
+            <button class="season-option is-active" type="button" data-season="winter" aria-pressed="true"><span aria-hidden="true">❄️</span><span>Winter</span></button>
+            <button class="season-option" type="button" data-season="spring" aria-pressed="false"><span aria-hidden="true">🌷</span><span>Spring</span></button>
+            <button class="season-option" type="button" data-season="summer" aria-pressed="false"><span aria-hidden="true">☀️</span><span>Summer</span></button>
+            <button class="season-option" type="button" data-season="autumn" aria-pressed="false"><span aria-hidden="true">🍂</span><span>Autumn</span></button>
+          </div>
+        </fieldset>
+
+        <div class="field">
+          <label for="message-input">Your message</label>
+          <textarea id="message-input" maxlength="120" rows="2" placeholder="Wishing you a season full of lovely things…"></textarea>
+          <span class="field-hint"><span id="character-count">0</span>/120</span>
+        </div>
+        <div class="field">
+          <label for="sender-input">Sign it with</label>
+          <input id="sender-input" type="text" maxlength="40" placeholder="Your name">
+        </div>
+      </div>
+    </section>
+
+    <section class="preview-column" aria-label="Card preview">
+      <div class="preview-heading"><span>THE PREVIEW</span><span class="live-dot">● LIVE</span></div>
+      <article class="greeting-card winter" id="greeting-card" aria-label="Animated greeting card preview">
+        <div class="card-grain" aria-hidden="true"></div>
+        <div class="card-content">
+          <div class="card-stamp" id="card-stamp" aria-hidden="true">❄</div>
+          <p class="card-season" id="card-season">A little winter magic</p>
+          <div class="card-illustration" id="card-illustration" aria-hidden="true">
+            <span class="illustration-glow"></span><span class="illustration-main">☃️</span><span class="floaty floaty-one">✦</span><span class="floaty floaty-two">✧</span><span class="floaty floaty-three">❄</span>
+          </div>
+          <h2 class="card-title" id="card-title">Warm wishes<br>for you</h2>
+          <p class="card-message" id="card-message">Wishing you a season full of lovely things…</p>
+          <p class="card-signoff" id="card-signoff">With love, <span id="card-sender">Someone who cares</span></p>
+        </div>
+        <div class="card-footer"><span>MADE WITH A LITTLE LOVE</span><span aria-hidden="true">♡</span></div>
+      </article>
+      <div class="preview-caption"><span class="sparkle" aria-hidden="true">✦</span> Your card is alive with a little seasonal sparkle.</div>
+      <div class="actions">
+        <button class="button button-primary" id="share-button" type="button"><span aria-hidden="true">↗</span> Copy share link</button>
+        <button class="button button-secondary" id="download-button" type="button"><span aria-hidden="true">↓</span> Download card</button>
+      </div>
+      <p class="status-message" id="status-message" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+  <footer class="site-footer"><span>Made for the moments that matter.</span><span>✳ &nbsp; A little seasons project</span></footer>
+</body>
+</html>
