@@ -1,10 +1,12 @@
-# Little Seasons
+# Animation Greeting Card Creator
 
-A playful, responsive web app for making animated seasonal greeting cards. Choose winter, spring, summer, or autumn; write a personal note; then share a link or download a standalone animated HTML card.
+A playful, responsive web app for creating animated seasonal greeting cards. Choose winter, spring, summer, or autumn; add a message and sign-off; then share a link or download a standalone HTML card.
 
-## Run locally
+## Use the app
 
-Open `index.html` in a modern browser. No build step or dependencies are required.
+Open `index.html` in a modern browser. No installation or build step is required.
+
+The GitHub Pages site is published at <https://aistation1kh.github.io/animation-greeting-card-creator/> after the deployment workflow completes.
 
 ## Features
 
@@ -13,3 +15,8 @@ Open `index.html` in a modern browser. No build step or dependencies are require
 - Shareable links that restore the card's season and message
 - Downloadable, self-contained animated HTML cards
 - Responsive layout and reduced-motion support
+
+## Automation
+
+- Every push to `main` deploys the static app to GitHub Pages.
+- Opening an issue adds a comment linking to the published app.
